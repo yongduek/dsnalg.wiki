@@ -1,4 +1,6 @@
-0. C++, Template class
+0. C++, Template class, Basic Data Structure
+   - array
+   - linked list
 
 1. Sorting
   - insertion sort
